@@ -1,0 +1,130 @@
+﻿<!doctype html>
+<html lang="es-UY">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f172a"><meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Voltaje"><title>Voltaje · Cotizador de viajes</title>
+<style>
+:root{color-scheme:dark;--bg:#0f172a;--card:#172136;--line:#364158;--sub:#b6c1d4;--ink:#f3f5fa;--lime:#cbf677;--purple:#bda8fc;font:16px/1.45 system-ui,-apple-system,sans-serif}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink)}header{border-bottom:1px solid var(--line)}.bar,main{max-width:1140px;margin:auto;padding:0 24px}.bar,.row,.section-title,.metric,.brand{display:flex;align-items:center;gap:12px}.bar{height:72px;justify-content:space-between}.logo{display:grid;place-items:center;width:36px;height:36px;background:var(--lime);color:#19232a;border-radius:12px;font-size:30px;font-weight:900}.brand{font-size:24px;letter-spacing:-1.4px;font-weight:800}.region{color:var(--sub);font-size:14px;border-left:1px solid var(--line);margin-left:8px;padding-left:18px;letter-spacing:0;font-weight:500}button,.button,input,textarea{font:inherit}button,.button{border:1px solid var(--line);background:#222e45;color:var(--ink);border-radius:9px;min-height:44px;padding:8px 14px;cursor:pointer;font-weight:600}.button{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}button:hover,.button:hover{border-color:var(--purple)}:focus-visible{outline:3px solid var(--purple);outline-offset:2px}button:disabled,.disabled{opacity:.48;cursor:default}h1{font-size:clamp(32px,5vw,50px);letter-spacing:-.055em;margin:0;line-height:1.12}main{padding-top:36px;padding-bottom:50px}.intro{margin:7px 0 26px;color:var(--sub)}.layout{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(300px,1fr);gap:20px;align-items:start}.stack{display:grid;gap:14px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}.section-title{margin-bottom:16px}.icon{color:var(--purple);display:inline-grid;place-items:center;background:#302d49;border-radius:9px;width:34px;height:34px;font-size:20px}h2,h3,p{margin:0}h2{font-size:20px;letter-spacing:-.035em}h3{font-size:16px}label,.label{display:block;font-size:14px;font-weight:600}.split{display:flex;justify-content:space-between;align-items:center;gap:8px}.loc{font-size:14px;background:none;color:var(--lime);border:0;padding:5px}.field{display:flex;align-items:center;background:#101a2b;border:1px solid var(--line);border-radius:10px;padding-left:13px}.field:focus-within{border-color:var(--purple)}input,textarea{background:#101a2b;border:1px solid var(--line);color:var(--ink);min-height:46px;padding:9px 12px;border-radius:9px;width:100%;min-width:0}input::placeholder{color:#94a1b8}.field input{background:none;border:0}.field button{background:none;border:0;color:var(--sub);font-size:14px}.dot{width:10px;height:10px;flex:none;border:2px solid var(--purple);border-radius:100%}.end{border-radius:2px;border-color:var(--lime)}.dest{margin:14px 0 6px}.results:empty,.hint:empty{display:none}.results{background:#101a2b;border-radius:9px;margin-top:4px}.results button{width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);font-size:14px}.hint,small{color:var(--sub);font-size:13px}.hint{margin-top:9px}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.metric{gap:4px;margin-top:6px;border:1px solid var(--line);background:#101a2b;border-radius:10px;padding-right:4px}.metric input{border:0;background:none;font-size:20px;font-weight:650}.metric button{white-space:nowrap;padding:5px 9px;font-size:14px;color:var(--purple)}.options{display:flex;flex-wrap:wrap;gap:8px}.options button{font-size:14px;background:#111b2e;text-align:left}.options button[aria-pressed=true]{border-color:var(--purple);background:#34304c;color:#e6dfff}.options button span{margin-left:5px;color:var(--sub);font-variant-numeric:tabular-nums}.adjust{margin:20px 0 10px;border-top:1px solid var(--line);padding-top:17px}.custom{margin-top:10px}.summary{position:sticky;top:16px}.quote{position:relative;overflow:hidden;background:var(--lime);color:#182522;border-radius:18px;padding:24px}.quote:before{content:"";position:absolute;pointer-events:none;width:65%;height:150%;right:-25%;top:-39%;background:repeating-radial-gradient(ellipse at center,transparent 0 10px,#4b672f55 11px 12px,transparent 13px 17px);transform:rotate(-32deg);border-radius:50%}.quote>*{position:relative}.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.amount{display:flex;align-items:baseline;gap:10px;margin:11px 0 15px}.amount strong{font-size:clamp(46px,6vw,72px);line-height:1.15;letter-spacing:-.07em;overflow-wrap:anywhere}.amount span{font-weight:700}.trip{border-top:1px solid #566f4880;padding-top:13px;font-size:14px;font-weight:600}.receipt{margin:14px 0 20px}.receipt div{display:flex;justify-content:space-between;gap:10px;padding:8px 0;color:var(--sub)}.receipt b{color:var(--ink)}.receipt .net{border-top:1px dashed var(--line);margin-top:5px;padding-top:12px}.net b{color:var(--lime)}.primary{background:var(--purple);color:#1c1630;border-color:transparent;width:100%}.actions{display:grid;grid-template-columns:1.7fr 1fr;gap:8px;margin-top:9px}.footer{margin:16px 0;color:var(--sub);font-size:13px}.footer a,a{color:var(--purple)}dialog{color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;width:min(520px,94vw);max-height:88dvh;padding:22px}dialog::backdrop{background:#070c18c9}dialog h3{margin:16px 0 10px}dialog input{margin-top:4px}dialog .two{row-gap:10px}.dialogActions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.dialogActions .primary{width:auto}summary{cursor:pointer;min-height:44px;padding-top:10px}textarea{height:110px}[hidden]{display:none!important}@media(max-width:780px){.layout{grid-template-columns:1fr}.summary{position:static}.bar,main{padding-left:16px;padding-right:16px}main{padding-top:24px}.card{padding:17px}.region{display:none}.bar{height:60px}.intro{margin-bottom:18px}.two{gap:9px}.metric input{padding-left:8px}.metric button{font-size:13px}.quote{padding:20px}}
+</style></head><body>
+<header><div class="bar"><div class="brand"><span class="logo" aria-hidden="true">ϟ</span>Voltaje<span class="region">Montevideo · Área metropolitana</span></div><button id="settings" aria-label="Abrir configuración">⚙ Configuración</button></div></header>
+<main><h1>Cotizador de viajes</h1><p class="intro">Calculá la tarifa de tu próximo viaje en auto eléctrico.</p>
+<div class="layout"><div class="stack"><section class="card"><div class="section-title"><span class="icon" aria-hidden="true">⌖</span><h2>Recorrido</h2></div>
+<div class="split"><label for="origin">Origen · Recogida</label><button class="loc" id="geo">📍 Mi ubicación</button></div><div class="field"><i class="dot"></i><input id="origin" autocomplete="off" placeholder="Ingresá el punto de partida"><button id="searchOrigin" aria-label="Buscar origen">Buscar</button></div><div class="results" id="originList"></div>
+<label class="dest" for="destination">Destino · Bajada</label><div class="field"><i class="dot end"></i><input id="destination" autocomplete="off" placeholder="Ingresá el punto de llegada"><button id="searchDest" aria-label="Buscar destino">Buscar</button></div><div class="results" id="destinationList"></div><p class="hint" id="pointNotes"></p><p class="hint" role="status" id="routeStatus"></p></section>
+<section class="card"><div class="section-title"><span class="icon" aria-hidden="true">◷</span><h2>Distancia y tiempo</h2></div><div class="two"><div><label for="km">Distancia (km)</label><div class="metric"><input type="number" id="km" min="0" step="any" placeholder="0" inputmode="decimal"><button id="addKm">+1 km</button></div></div><div><label for="min">Tiempo (min)</label><div class="metric"><input type="number" id="min" min="0" step="any" placeholder="0" inputmode="decimal"><button id="addMin">+5 min</button></div></div></div></section>
+<section class="card"><div class="section-title"><span class="icon" aria-hidden="true">≋</span><h2>Demanda y ajustes</h2></div><div id="scenarios" class="options" role="group" aria-label="Escenario de demanda"></div><label class="custom" id="customBox" hidden>Multiplicador personalizado<input type="number" id="custom" value="1" min="1" max="3.5" step="any"></label><h3 class="adjust">Ajuste frente a apps</h3><div id="adjustments" class="options" role="group" aria-label="Ajuste competitivo"></div></section></div>
+<aside class="summary stack"><section class="quote"><p class="eyebrow">Cotización sugerida</p><div class="amount"><strong id="price">$ —</strong><span>UYU</span></div><div id="trip" class="trip">Ingresá los km y minutos del viaje</div></section>
+<section class="card"><div class="section-title"><span class="icon" aria-hidden="true">ϟ</span><h2>Control interno</h2></div><div class="receipt"><div><span>Costo eléctrico estimado</span><b id="energy">—</b></div><div class="net"><span>Ganancia aproximada</span><b id="profit">—</b></div><small>Precio sugerido menos electricidad.</small></div><button class="primary" id="copy" disabled>Copiar mensaje para cliente (WhatsApp)</button><div class="actions"><a class="button disabled" aria-disabled="true" id="waze" target="_blank" rel="noopener">Abrir en Waze ↗</a><button id="clear">Limpiar</button></div><p class="hint" id="feedback" role="status"></p><textarea id="manualCopy" aria-label="Mensaje para copiar" hidden readonly></textarea></section></aside></div>
+<p class="footer">Direcciones y rutas · © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · <a href="https://sig.montevideo.gub.uy/geoservicios-ogc.html">Puertas oficiales de Montevideo</a> · Photon · Nominatim · OSRM</p></main>
+<dialog id="modal"><form id="config"><div class="split"><h2>Configuración</h2><button type="button" id="closeModal" aria-label="Cerrar configuración">✕</button></div><div id="configFields"></div><div class="dialogActions"><button class="primary">Guardar cambios</button><button type="button" id="defaults">Restaurar valores por defecto</button></div></form><details><summary>Instalación y uso sin señal</summary><p class="hint">Para reabrir la app sin conexión, descargá el complemento y publicá sw.js junto a index.html por HTTPS. Abrí la página con señal hasta ver la confirmación aquí. Luego agregala a la pantalla de inicio. Las direcciones nuevas y las rutas requieren internet.</p><button id="download">Descargar sw.js</button><p class="hint" id="offlineState">El cálculo manual funciona con la página abierta.</p></details></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const defaults={base:65,perKm:26,perMin:6.5,floor:140,consumption:16,electricity:8,normal:1,night:1.25,peak:1.6,party:2.2};
+const names={normal:'Normal',night:'Nocturna / Finde',peak:'Feriado / Alta demanda',party:'Noche de la Nostalgia / Fiestas',custom:'Personalizado'};
+const sections=[['Tarifas en UYU',{base:'Bajada de bandera',perKm:'Precio por km',perMin:'Precio por minuto',floor:'Tarifa mínima'}],['Escenarios de demanda',Object.fromEntries(Object.entries(names).filter(([k])=>k!=='custom'))],['Electricidad · valores estimados',{consumption:'Consumo (kWh/100 km)',electricity:'Precio (UYU/kWh)'}]];
+const key='voltaje.tarifas.v1', fmt=(n,d=2)=>n.toLocaleString('es-UY',{maximumFractionDigits:d}), money=n=>'$ '+fmt(n);
+let cfg={...defaults},scenario='normal',adjust=0,current=null;
+try{const saved=JSON.parse(localStorage.getItem(key));for(const k in defaults){const v=saved?.[k];if(Number.isFinite(v)&&v>=(k in names?1:0)&&(!(k in names)||v<=3.5))cfg[k]=v}}catch{}
+function quote(km,min,m,a,c){
+ const raw=(c.base+km*c.perKm+min*c.perMin)*m*(1+a/100);
+ const price=Math.max(10*Math.ceil(c.floor/10),10*Math.round(raw/10));
+ const cost=km*c.consumption*c.electricity/100;
+ return {price,cost,net:price-cost};
+}
+function render(){
+ const dist=$('km').valueAsNumber,time=$('min').valueAsNumber,m=scenario==='custom'?$('custom').valueAsNumber:cfg[scenario];
+ current=dist>=0&&time>=0&&m>=1&&m<=3.5?quote(dist,time,m,adjust,cfg):null;
+ if(current&&!Object.values(current).every(Number.isFinite))current=null;
+ $('price').textContent=current?money(current.price):'$ —';
+ $('trip').textContent=current?fmt(dist)+' km   ·   '+fmt(time)+' min   ·   '+names[scenario]:'Ingresá km, minutos y un multiplicador válido';
+ $('energy').textContent=current?money(current.cost):'—';$('profit').textContent=current?money(current.net):'—';
+ $('copy').disabled=!current||!$('origin').value.trim()||!$('destination').value.trim();
+ $('feedback').textContent=current&&$('copy').disabled?'Completá origen y destino para copiar el mensaje.':'';
+ $('manualCopy').hidden=true;
+}
+function buttons(parent,items,active,choose){const box=$(parent);box.replaceChildren();for(const [value,label,detail] of items){const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-pressed',String(value===active));if(detail){const s=document.createElement('span');s.textContent=detail;b.append(s)}b.onclick=()=>{choose(value);controls();box.querySelector('[aria-pressed=true]').focus();render()};box.append(b)}}
+function controls(){buttons('scenarios',Object.entries(names).map(([k,v])=>[k,v,k==='custom'?'':fmt(cfg[k])+'×']),scenario,v=>scenario=v);$('customBox').hidden=scenario!=='custom';buttons('adjustments',[[-15,'−15%','Competitivo'],[0,'0%','Referencia'],[10,'+10%','Recargo']],adjust,v=>adjust=v)}
+for(const [title,fields] of sections){const h=document.createElement('h3');h.textContent=title;const grid=document.createElement('div');grid.className='two';for(const [k,label] of Object.entries(fields)){const l=document.createElement('label');l.textContent=label;const i=document.createElement('input');i.type='number';i.step='any';i.min=k in names?'1':'0';if(k in names)i.max='3.5';i.required=true;i.id='setting_'+k;l.append(i);grid.append(l)}$('configFields').append(h,grid)}
+function fill(c){for(const k in defaults)$('setting_'+k).value=c[k]}
+$('settings').onclick=()=>{fill(cfg);$('modal').showModal()};$('closeModal').onclick=()=>$('modal').close();$('defaults').onclick=()=>fill(defaults);
+$('config').onsubmit=e=>{e.preventDefault();for(const k in defaults)cfg[k]=$('setting_'+k).valueAsNumber;let stored=true;try{localStorage.setItem(key,JSON.stringify(cfg))}catch{stored=false}controls();render();$('modal').close();$('feedback').textContent=stored?'Configuración guardada.':'Cambios aplicados solo a esta sesión.'};
+const pointNotes={};function showPointNotes(){$('pointNotes').textContent=ids.filter(k=>pointNotes[k]).map(k=>(k==='origin'?'Origen':'Destino')+' · '+pointNotes[k]).join(' / ')}
+const ids=['origin','destination'],points={},versions={origin:0,destination:0},timers={},cache=new Map();
+let routeVersion=0,autoMetrics=false,nextSearch=0;
+function invalidate(id){pointNotes[id]='';showPointNotes();clearTimeout(timers[id]);versions[id]++;points[id]=null;$(id+'List').replaceChildren();routeVersion++;if(autoMetrics){$('km').value='';$('min').value='';autoMetrics=false}setWaze();$('routeStatus').textContent='';render()}
+function setWaze(){const p=points.destination,a=$('waze');if(p)a.href='https://waze.com/ul?ll='+p[1]+','+p[0]+'&navigate=yes';else a.removeAttribute('href');a.classList.toggle('disabled',!p);a.setAttribute('aria-disabled',String(!p))}
+async function json(url){const controller=new AbortController(),t=setTimeout(()=>controller.abort(),12000);try{const res=await fetch(url,{signal:controller.signal});if(!res.ok)throw Error();return await res.json()}finally{clearTimeout(t)}}
+async function route(){if(!points.origin||!points.destination)return;const version=++routeVersion;$('routeStatus').textContent='Calculando recorrido…';try{const data=await json('https://router.project-osrm.org/route/v1/driving/'+points.origin.join(',')+';'+points.destination.join(',')+'?overview=false&steps=false');if(version!==routeVersion)return;const r=data.routes?.[0];if(!r||!Number.isFinite(r.distance)||!Number.isFinite(r.duration))throw Error();$('km').value=(r.distance/1000).toFixed(1);$('min').value=Math.ceil(r.duration/60);autoMetrics=true;$('routeStatus').textContent='Recorrido calculado. Podés ajustar km y minutos.';render()}catch{if(version===routeVersion)$('routeStatus').textContent='Ruta no disponible. Ingresá km y minutos manualmente.'}}
+function selectPoint(id,label,coords){invalidate(id);$(id).value=label;points[id]=coords;setWaze();render();route()}
+function foldStreet(value){
+ return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toUpperCase();
+}
+function parseDoor(query){
+ const match=query.trim().match(/^(.+?)\s+(\d{1,5})(?:\s*,\s*Montevideo)?$/iu);
+ if(!match||match[1].includes(','))return null;
+ const words=foldStreet(match[1]).match(/[A-Z0-9]+/g)||[];
+ if(!words.length||!words.some(w=>/[A-Z]{2}/.test(w)))return null;
+ return {street:match[1].trim(),number:Number(match[2]),words};
+}
+async function municipalDoors(door){
+ const {street,number,words}=door;
+ const url=new URL('https://montevideo.gub.uy/app/geoserver/ows');
+ const conditions=words.map(word=>"nom_calle ILIKE '%"+word+"%'");
+ conditions.push('num_puerta BETWEEN '+Math.max(1,number-12)+' AND '+(number+12));
+ url.search=new URLSearchParams({service:'WFS',version:'1.0.0',request:'GetFeature',typeName:'mapstore-base:cb_v_mdg_accesos_puerta',outputFormat:'application/json',srsName:'EPSG:4326',maxFeatures:100,CQL_FILTER:conditions.join(' AND ')});
+ const data=await json(url);
+ const matches=data.features.filter(f=>f.geometry?.type==='Point'&&f.geometry.coordinates.length===2&&f.geometry.coordinates.every(Number.isFinite));
+ matches.sort((a,b)=>Math.abs(a.properties.num_puerta-number)-Math.abs(b.properties.num_puerta-number)||a.properties.num_puerta-b.properties.num_puerta);
+ const seen=new Set(),results=[];
+ for(const f of matches){
+  const p=f.properties,exact=p.num_puerta===number&&!p.letra;
+  const official=String(p.nom_calle).trim();
+  const streetLabel=foldStreet(street)===foldStreet(official)?street:official;
+  const address=streetLabel+' '+number+', Montevideo';
+  const ref=p.num_puerta+(p.letra||'');
+  const label=exact?address:address+' · Aproximado (referencia: '+ref+')';
+  const identity=official+'|'+f.geometry.coordinates.join(',');
+  if(seen.has(identity))continue;
+  seen.add(identity);results.push([label,f.geometry.coordinates,address,exact]);
+ }
+ return results.slice(0,4);
+}
+async function search(id,explicit){clearTimeout(timers[id]);const q=$(id).value.trim(),version=++versions[id];if(q.length<3)return;if(explicit)document.getElementById('routeStatus').textContent='Buscando dirección…';const list=$(id+'List'),key=[explicit,q.toLowerCase()].join('|');try{let results=cache.get(key);
+ if(!results){const door=parseDoor(q);let nearby=[];if(door){try{nearby=await municipalDoors(door)}catch{}if(version!==versions[id])return}const exact=nearby.filter(row=>row[3]);if(exact.length){results=exact}else if(nearby.length&&!explicit){results=nearby}else{try{let url;if(explicit){const wait=Math.max(0,nextSearch-Date.now());nextSearch=Date.now()+wait+1100;if(wait)await new Promise(r=>setTimeout(r,wait));if(version!==versions[id])return;url=new URL('https://nominatim.openstreetmap.org/search');url.search=new URLSearchParams({q,format:'jsonv2',countrycodes:'uy',viewbox:'-56.6,-34.3,-55.4,-35',limit:5});if(door)url.searchParams.set('addressdetails','1');results=(await json(url)).filter(p=>!door||String(p.address?.house_number)===String(door.number)).map(p=>[p.display_name,[+p.lon,+p.lat]])}
+ else{url=new URL('https://photon.komoot.io/api/');url.search=new URLSearchParams({q,lat:-34.84,lon:-56.12,bbox:'-58.45,-35.04,-53.05,-30.08',limit:8});const data=await json(url);results=data.features.filter(f=>f.properties.countrycode?.toLowerCase()==='uy'&&(!door||String(f.properties.housenumber)===String(door.number))).map(f=>{const p=f.properties;return [[...new Set([[p.street,p.housenumber].filter(Boolean).join(' '),p.name,p.city||p.district,p.state].filter(Boolean))].join(', '),f.geometry.coordinates]})}
+ }catch(error){if(!nearby.length)throw error;results=[]}results=[...results,...nearby]}if(cache.size>=100)cache.clear();if(results.length)cache.set(key,results)}
+ if(version!==versions[id])return;list.replaceChildren();$('routeStatus').textContent=results.length?'':explicit?'Sin resultados. Podés cotizar manualmente.':'Probá con Buscar o ingresá km y minutos.';for(const [label,coords,address,exact] of results){const b=document.createElement('button');b.textContent=label;b.onclick=()=>{selectPoint(id,address||label,coords);pointNotes[id]=exact===false?label.split(' · ')[1]:'';showPointNotes()};list.append(b)}
+ }catch{if(version===versions[id])$('routeStatus').textContent='Búsqueda no disponible. Podés ingresar el recorrido manualmente.'}}
+for(const id of ids){$(id).oninput=()=>{invalidate(id);timers[id]=setTimeout(()=>search(id,false),500)};$(id).onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();search(id,true)}if(e.key==='Escape'){versions[id]++;clearTimeout(timers[id]);$(id+'List').replaceChildren()}}}
+$('searchOrigin').onclick=()=>search('origin',true);$('searchDest').onclick=()=>search('destination',true);
+$('geo').onclick=()=>{if(!navigator.geolocation){$('routeStatus').textContent='Ubicación no disponible. Escribí el origen.';return}const v=++versions.origin;clearTimeout(timers.origin);$('routeStatus').textContent='Buscando tu ubicación…';navigator.geolocation.getCurrentPosition(p=>{if(v!==versions.origin)return;const {latitude,longitude}=p.coords;selectPoint('origin','Mi ubicación ('+latitude.toFixed(5)+', '+longitude.toFixed(5)+')',[longitude,latitude])},()=>{if(v===versions.origin)$('routeStatus').textContent='No se pudo obtener la ubicación. Revisá el permiso o escribí el origen.'},{timeout:12000,maximumAge:60000})};
+function manual(){routeVersion++;autoMetrics=false;$('routeStatus').textContent='Recorrido ajustado manualmente.';render()}
+for(const id of ['km','min'])$(id).oninput=manual;
+for(const [btn,id,n] of [['addKm','km',1],['addMin','min',5]])$(btn).onclick=()=>{$(id).value=Number((Math.max(0,$(id).valueAsNumber||0)+n).toFixed(3));manual()};
+$('custom').oninput=render;
+$('copy').onclick=async()=>{if(!current)return;const msg='¡Hola! El viaje desde '+$('origin').value.trim()+' hasta '+$('destination').value.trim()+' (aprox. '+fmt($('km').valueAsNumber)+' km / '+fmt($('min').valueAsNumber)+' min) sale '+money(current.price)+'. Cualquier consulta me avisás.';try{await navigator.clipboard.writeText(msg);$('feedback').textContent='¡Copiado!'}catch{const t=$('manualCopy');t.hidden=false;t.value=msg;t.select();let copied=false;try{copied=document.execCommand('copy')}catch{}if(copied)t.hidden=true;$('feedback').textContent=copied?'¡Copiado!':'Mantené presionado el mensaje y elegí Copiar.'}};
+$('clear').onclick=()=>{for(const id of ids){$(id).value='';invalidate(id)}$('km').value=$('min').value='';scenario='normal';adjust=0;$('custom').value=1;controls();render();$('origin').focus()};
+controls();render();
+</script>
+<script>
+const homeURL=new URL('./index.html',location.href).href;
+function appIcon(size){const canvas=document.createElement('canvas');canvas.width=canvas.height=size;const c=canvas.getContext('2d');c.scale(size/100,size/100);c.fillStyle='#cbf677';c.fillRect(0,0,100,100);c.fillStyle='#182522';c.beginPath();for(const [x,y] of [[57,12],[27,57],[47,57],[42,88],[74,41],[53,41]])c.lineTo(x,y);c.closePath();c.fill();return canvas.toDataURL()}
+const icons=[192,512].map(size=>({src:appIcon(size),sizes:size+'x'+size,type:'image/png',purpose:'any'}));
+function link(rel,href){const e=document.createElement('link');e.rel=rel;e.href=href;document.head.append(e)}
+link('icon',icons[0].src);link('apple-touch-icon',icons[0].src);
+link('manifest','data:application/manifest+json;charset=utf-8,'+encodeURIComponent(JSON.stringify({id:homeURL,name:'Voltaje · Cotizador de viajes',short_name:'Voltaje',start_url:homeURL,scope:new URL('./',homeURL).href,display:'standalone',background_color:'#0f172a',theme_color:'#0f172a',icons})));
+const workerSource=`const home=new URL('index.html',self.registration.scope).href;
+const cacheName='voltaje-v1-'+self.registration.scope;
+self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(cacheName);await cache.add(new Request(home,{cache:'reload'}));await self.skipWaiting()})()));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
+self.addEventListener('fetch',event=>{const u=new URL(event.request.url);if(event.request.mode!=='navigate'||(u.origin+u.pathname!==home&&u.origin+u.pathname!==self.registration.scope))return;
+event.respondWith((async()=>{const cache=await caches.open(cacheName);try{const response=await fetch(event.request);if(response.ok&&response.headers.get('content-type')?.includes('text/html')){await cache.put(home,response.clone());return response}return await cache.match(home)||response}catch{const saved=await cache.match(home);return saved||Response.error()}})())});`;
+$('download').onclick=()=>{const a=document.createElement('a');const url=URL.createObjectURL(new Blob([workerSource],{type:'text/javascript'}));a.href=url;a.download='sw.js';a.click();setTimeout(()=>URL.revokeObjectURL(url),5000)};
+async function enableOffline(){if(!('serviceWorker' in navigator)||!/^https?:$/.test(location.protocol))return;try{const url=new URL('sw.js',homeURL);const probe=await fetch(url,{method:'HEAD'});if(!probe.ok||!/javascript|ecmascript/i.test(probe.headers.get('content-type')||''))return;await navigator.serviceWorker.register(url);await navigator.serviceWorker.ready;$('offlineState').textContent='Lista para reabrir sin conexión en este navegador.'}catch{}}
+enableOffline();
+</script></body></html>
+
+
+
